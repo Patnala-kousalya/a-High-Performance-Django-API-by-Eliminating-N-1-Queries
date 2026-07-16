@@ -1,0 +1,20 @@
+{
+  "naive": {
+    "query_count": 401,
+    "avg_response_ms": 835.27,
+    "min_response_ms": 596.13,
+    "max_response_ms": 1372.7
+  },
+  "optimized": {
+    "query_count": 1,
+    "avg_response_ms": 54.0,
+    "min_response_ms": 36.66,
+    "max_response_ms": 102.58
+  },
+  "advanced": {
+    "query_count": 1,
+    "avg_response_ms": 58.05,
+    "min_response_ms": 34.35,
+    "max_response_ms": 149.71
+  }
+}
